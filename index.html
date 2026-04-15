@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Innovation Workshop</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #050505;
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #60a5fa, #a78bfa, #f472b6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .glow-button {
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .glow-button:hover {
+            box-shadow: 0 0 20px rgba(96, 165, 250, 0.4);
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body class="text-gray-100 min-h-screen flex flex-col">
+
+    <!-- Navigation -->
+    <nav class="p-6 flex justify-between items-center max-w-7xl mx-auto w-full">
+        <div class="text-2xl font-bold tracking-tighter">AI<span class="text-blue-500">WS</span></div>
+        <div class="space-x-8 hidden md:block text-sm font-medium text-gray-400">
+            <a href="#" class="hover:text-white transition-colors">Curriculum</a>
+            <a href="#" class="hover:text-white transition-colors">Speakers</a>
+            <a href="#" class="hover:text-white transition-colors">Pricing</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <main class="flex-grow flex flex-col items-center justify-center px-4 py-20 text-center">
+        <div class="inline-block px-4 py-1.5 mb-6 text-xs font-semibold tracking-widest text-blue-400 uppercase bg-blue-900/20 border border-blue-500/30 rounded-full">
+            Limited Seats Available • 2026 Edition
+        </div>
+        
+        <h1 class="text-5xl md:text-7xl font-extrabold mb-6 tracking-tight">
+            The Future of <br> <span class="gradient-text">Applied Intelligence</span>
+        </h1>
+        
+        <p class="text-gray-400 text-lg md:text-xl max-w-2xl mb-10 leading-relaxed">
+            Join the world's leading engineers and researchers for an immersive 3-day deep dive into Large Language Models, Generative Agents, and Neural Architectures.
+        </p>
+
+        <!-- Requested Links -->
+        <div class="flex flex-col sm:flex-row gap-4 w-full justify-center items-center">
+            <a href="test1.html" class="glow-button w-64 py-4 bg-blue-600 hover:bg-blue-500 text-white rounded-xl font-bold text-lg shadow-lg">
+                test1
+            </a>
+            <a href="test2.html" class="glow-button w-64 py-4 bg-gray-900 border border-gray-800 hover:bg-gray-800 text-white rounded-xl font-bold text-lg">
+                test2
+            </a>
+        </div>
+
+        <!-- Trust Signals -->
+        <div class="mt-20 pt-10 border-t border-white/5 w-full max-w-4xl">
+            <p class="text-xs uppercase tracking-widest text-gray-500 mb-8 font-semibold">Workshop Modules Include</p>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 opacity-50 grayscale contrast-125">
+                <div class="font-bold text-sm italic">PYTORCH</div>
+                <div class="font-bold text-sm italic">TRANSFORMERS</div>
+                <div class="font-bold text-sm italic">GPU OPTIMIZATION</div>
+                <div class="font-bold text-sm italic">AGENTIC AI</div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="p-8 border-t border-white/5 text-center text-gray-600 text-sm">
+        <p>&copy; 2026 AI Workshop Global. Designed for performance.</p>
+    </footer>
+
+</body>
+</html>
